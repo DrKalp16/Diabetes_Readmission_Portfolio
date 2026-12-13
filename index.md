@@ -2,11 +2,11 @@
 
 <div align="center">
 
-**Author: Kalp Patel**
+<b> <h2> Author: Kalp Patel </h2> </b>
 
-**Course:** Regression Analysis
+Course: Regression Analysis
 
-**University:** Rutgers University–New Brunswick
+University: Rutgers University, New Brunswick
 
 </div>
 
