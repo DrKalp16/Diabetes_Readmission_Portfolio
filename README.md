@@ -1,10 +1,20 @@
+<div align="center">
+
+**Author: Kalp Patel**
+
+**Course:** Regression Analysis
+
+**University:** Rutgers University, New Brunswick
 
 
-# Resume Project Title
+</div>
+
+# Project Title
 
 **Real-World Evidence Analysis of 30-Day Hospital Readmission Risk in Type 2 Diabetes**
 
-# Resume Description
+
+# Description
 
 Conducted retrospective real-world evidence analysis using EHR data from 130 U.S. hospitals to identify predictors of 30-day diabetes-related hospital readmission. Performed clinical data cleaning, exploratory analysis, hypothesis testing, multivariable logistic regression modeling, ROC analysis (AUC=0.63), and developed statistical visualizations using R.
 ## Project Overview
